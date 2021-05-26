@@ -2,7 +2,7 @@
 
 ### Quick Links
 
-* [General Information](https://github.com/BoostGSoC19/tensor/wiki/General-Information)
+* [General Information](https://github.com/BoostGSoC21/ublas/wiki/General-Information)
 
 * [Issues](https://github.com/BoostGSoC21/ublas/issues)
 
