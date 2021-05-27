@@ -15,6 +15,6 @@
   * [Project Board]()
 * ## shikhar's wiki
   
-  * [Home](https://github.com/BoostGSoC21/ublas/wiki/rainmaker-home)
+  * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
   * [Project Description]()
   * [Project Board]()
