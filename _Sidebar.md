@@ -13,7 +13,7 @@
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
   * [Project Description]()
   * [Project Board]()
-* ## rainmaker's wiki
+* ## shikhar's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/rainmaker-home)
   * [Project Description]()
