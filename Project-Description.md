@@ -21,3 +21,5 @@ Shikhar's Task
 More information about the other project can be found in the respective [wiki](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
 
 ### Future Work
+I([@shikharvashistha](https://github.com/shikharvashistha)) would like to contribute in other relevant and related fields to the above mentioned task in future also. Time to time I will be contributing to the repository so as to help the developer community and returning back a part of what I have received during my association with GSoC. I will be really grateful if the organization permits me to become their team member for a longer period of time. 
+In case if you find me eligible to work for any issue, project allocation, task in the above mentioned subject- I will happily work on the same if provided a chance.
