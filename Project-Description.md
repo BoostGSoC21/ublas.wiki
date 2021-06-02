@@ -14,9 +14,9 @@ Shikhar's Task
 
 |                           Phase                           |                           Work                           | Deadline                                          |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | ------------------------------------------------------------ |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Community Bonding  | Basic Ideology and Workflow of the project will be discussed with mentors | June 07 2021 |
+| 1 | Coding and improving the desired ideas   | June 16 2021 |
+| 2 | Working on suggestion's and feedback | August 23 2021 |
 
 
 Kannav's Task
