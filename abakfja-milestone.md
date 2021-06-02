@@ -1,6 +1,5 @@
 ## Milestones
------
-While I'll be following the rough outline of three. These milestones are little fine grained to be at most 2-3 weeks as I tend to work better with shorter deadlines.
+While I'll be following the rough outline of  two phases, these milestones are little fine grained to be at most 2-3 weeks as I tend to work better with shorter deadlines.
 
 | Major Milestone | Milestone                         | Issues                                                   | Start Date(inclusive) | Due date(inclusive) |
 | --------------- | --------------------------------- | -------------------------------------------------------- | --------------------- | ------------------- |
@@ -14,7 +13,7 @@ While I'll be following the rough outline of three. These milestones are little 
 ---
 The milestone defines the work done to implement the support of `subtensor`'s in Boost.uBLAS the primary aim of my project. More information about the work done can be found in the <a style="color:red">here</a>. 
 
-**Definition of Done: **Completing this milestone would signify that an implementation of `subtensor` has been created that acts as a view of a `tensor` and should provide tensor functions and should be treated as tensor.
+**Definition of Done:**Completing this milestone would signify that an implementation of `subtensor` has been created that acts as a view of a `tensor` and should provide tensor functions and should be treated as tensor.
 
 ### Auxiliary-types implementation
 
