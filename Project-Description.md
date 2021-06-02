@@ -14,9 +14,9 @@ Shikhar's Task
 
 |                           Phase                           |                           Work                           | Deadline                                          |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | ------------------------------------------------------------ |
-| Community Bonding  | Basic Ideology and Workflow of the project will be discussed with mentors | June 07 2021 |
-| 1 | Coding and Implementation of the Idea will be done  | July 16 2021 |
-| 2 | Working on suggestion's and feedback and improving the desired details | August 23 2021 |
+| Community Bonding  | Basic ideology and workflow of the project will be discussed with mentors | June 07 2021 |
+| 1 | Idea implementation and coding to be carried out | July 16 2021 |
+| 2 | Implementation of suggestion's and feedback received in phase 1 and improving the desired details accordingly | August 23 2021 |
 
 More information about the other project can be found in the respective [wiki](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
 
