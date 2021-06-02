@@ -6,6 +6,10 @@ As I was going through the current implementation of doc I found that there is a
 
 Reliable documentation for a programmer is important, as the presence of documentation can improve the quality of a codebase and keeps a track of all relevant and quality application's and its aspect. The main focus on working on documentation is to develop, maintain and knowledge transfer to the code fraternity. The documentation if successful prepares a database more easily accessible, help the new entrants to open source and simultaneously simplify the code thereby helping the cut the support costs.
 
+Thus, it is important to reengineer stereotypical view and thought process of the real programmers of not documenting the code. The developer ecosystem should know to utilize more valuable time in documentation then coding.
+
+Time and efforts are required in documenting the code of any organization as important as fulfilling the requirements of our life to sustain and grow. Therefore efforts are required in documenting the code, so that it will help the project in long run. The documentation provides some edge over befits by assisting the new developers of open source who get panicked by observing the hefty codebase. Enhances the overall quality of the code being used by other's. It makes the maintenance of the repository more effective. All the parts of the code base can be tracked easily. Proper documentation can help the system to run seamlessly even during absenteeism and attrition. 
+
 ## Relevance of my project proposal in Boost.ublas
 
 In my point of view each project has some organizational goals and in order to achieve the goals, the company derives the goals of employees from the organizational goals. As I have  a keen interest in understanding the way your organization works, and it will be a great privilege for me to make myself to be fit into as team member in the existing team to contribute the values towards achieving the organizational goals.
