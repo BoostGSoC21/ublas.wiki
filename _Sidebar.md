@@ -20,4 +20,4 @@
 * [Project Board](https://github.com/BoostGSoC21/ublas/projects/2)
 * [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/milestones)
 * #### Discussions
-  * [Setting up basic workflow](https://github.com/BoostGSoC21/ublas/discussions/10)
+  * [[**Resolved**]Setting up basic workflow](https://github.com/BoostGSoC21/ublas/discussions/10)
