@@ -8,13 +8,18 @@
 
 ### Wiki
 * [Home](https://github.com/BoostGSoC21/ublas/wiki)
-* ## abakfja's wiki
+* [Project Description]()
+* ## Abakfja's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
-  * [Project Description]()
+  * [Project Proposal]()
   * [Project Board]()
-* ## shikhar's wiki
+  * [Milestones and Tasks]()
+* ## Shikhar's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
-  * [Project Description]()
-  * [Project Board]()
+  * [Project Proposal]()
+  * [Project Board](https://github.com/BoostGSoC21/ublas/projects/2)
+  * [Milestones and Tasks]()
+  * #### Discussions
+  * [Setting up basic workflow](https://github.com/BoostGSoC21/ublas/discussions/10)
