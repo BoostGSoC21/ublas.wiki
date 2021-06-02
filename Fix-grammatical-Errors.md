@@ -1,5 +1,5 @@
 ## Milestones
-While I'll be following the rough outline of  two phases, these milestones are little fine grained to be at most 2-3 weeks as I tend to work better with shorter deadlines.
+While I'll be following the rough outline of two phases, these milestones are a little fine-grained to be at most 2-3 weeks as I tend to work better with shorter deadlines.
 
 | Major Milestone | Milestone                         | Issues                                                   | Start Date(inclusive) | Due date(inclusive) |
 | --------------- | --------------------------------- | -------------------------------------------------------- | --------------------- | ------------------- |
@@ -13,15 +13,15 @@ While I'll be following the rough outline of  two phases, these milestones are l
 ---
 The milestone defines the work done to implement the support of `subtensor`'s in Boost.uBLAS the primary aim of my project. More information about the work done can be found in the <a style="color:red">here</a>. 
 
-**Definition of Done:**Completing this milestone would signify that an implementation of `subtensor` has been created that acts as a view of a `tensor` and should provide tensor functions and should be treated as tensor.
+**Definition of Done:** Completing this milestone would signify that implementation of `subtensor` has been created that acts as a view of a `tensor` and should provide tensor functions and should be treated as a tensor.
 
 ### Auxiliary-types implementation
 
 ---
 
-Auxiliary types such as `span`, `slice` are especially as they are the primary way a user would create and interact with `subtensor`s. Such types increase the expressiveness of the library. They were implemented during GSoC'19, During this phase I would work on improving such types and better integrate them with my implementation of the `subtensor`.
+Auxiliary types such as `span`, `slice` are especially as they are the primary way a user would create and interact with `subtensor`s. Such types increase the expressiveness of the library. They were implemented during GSoC'19, During this phase, I would work on improving such types and better integrate them with my implementation of the `subtensor`.
 
-**Definition of Done:** Auxiliary types for span and slicing, strides etc. of `tensor` and `subtensor` 
+**Definition of Done:** Auxiliary types for span and slicing, strides, etc. of `tensor` and `subtensor` 
 
 ### First evaluation
 
