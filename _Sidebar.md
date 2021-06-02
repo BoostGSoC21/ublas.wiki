@@ -8,7 +8,7 @@
 
 ### Wiki
 * [Home](https://github.com/BoostGSoC21/ublas/wiki)
-* [Project Description]()
+* [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Project-Description)
  ## Abakfja's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
