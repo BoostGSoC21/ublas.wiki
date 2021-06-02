@@ -4,7 +4,7 @@ The Initial GSoC'21 proposal from Boost.uBLAS is to port documentation from html
 
 The Second Project is about Finalizing and improving the subtensor type: This project aims to add to the existing tensor implementation in Boost.uBLAS support for subtensors, i.e., views of tensors, along with the auxiliary types such as span/range. More on this could be found here.
 
-### Mentor 
+### Mentors 
 [Cem Bassoy](https://github.com/bassoy) and [David Bellot](https://github.com/yimyom).
 
 ### Milestones and Tasks
@@ -18,8 +18,6 @@ Shikhar's Task
 | 1 | Coding and Implementation of the Idea will be done  | July 16 2021 |
 | 2 | Working on suggestion's and feedback and improving the desired details | August 23 2021 |
 
-
-Kannav's Task
-
+More information about the other project can be found in the respective [wiki](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
 
 ### Future Work
