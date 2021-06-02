@@ -9,13 +9,13 @@
 ### Wiki
 * [Home](https://github.com/BoostGSoC21/ublas/wiki)
 * [Project Description]()
-* ## Abakfja's wiki
+ ## Abakfja's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
   * [Project Proposal]()
   * [Project Board]()
   * [Milestones and Tasks]()
-* ## Shikhar's wiki
+## Shikhar's wiki
   
   * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
   * [Project Proposal]()
