@@ -9,14 +9,7 @@ This wiki is to document the projects of Boost.uBLAS during Google Summer of Cod
 |    Kannav Mehta ([@abakfja](https://github.com/abakfja))     | [Finalizing and improving the subtensor type](https://summerofcode.withgoogle.com/projects/#6061868755451904) | [**link**](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home) |
 | Shikhar Vashistha ([@shikharvashistha](https://github.com/shikharvashistha)) | [Create new matrix and vector types](https://summerofcode.withgoogle.com/projects/#4602165349318656) | [**link**](https://github.com/BoostGSoC19/tensor/wiki/shikhar-home) |
 
-Please feel free to leave your suggestions and feedback here.
-
-
-Regards
-
-
-Shikhar & Kannav
-
+Please feel free to leave your suggestions and feedback.
 
 Mentors: Cem Bassoy([@bassoy](https://github.com/bassoy)) and David Bellot([@yimyom](https://github.com/yimyom)).
 
