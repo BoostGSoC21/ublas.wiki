@@ -9,10 +9,10 @@
 * [Home](https://github.com/BoostGSoC21/ublas/wiki)
 * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Project-Description)
 ### abakfja's wiki
-* [Home](https://github.com/BoostGSoC21/ublas/wiki/abakfja-home)
-* [Project Description]()
+* [Home](https://github.com/BoostGSoC21/ublas/wiki/subtensor-home)
+* [Project Description](https://github.com/BoostGSoC21/ublas/wiki/subtensor-project-proposal)
 * [Project Board](https://github.com/BoostGSoC21/ublas/projects/1)
-* [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/abakfja-milestone)
+* [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/subtensor-milestone)
 
 ### Shikhar's wiki
 * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
