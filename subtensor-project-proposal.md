@@ -22,9 +22,9 @@ subts = a; // where a is a tensor with the same extents
 auto tss = ts;
 ```
 
-Here since `subts` is only a view-type over the elements of `ts`, therefore the elements of `ts` that were referenced by `subts` would change and be reassigned to the values of `a`.  This is similar to slicing in languages such as `python(numpy)` and `Matlab.
+Here since `subts` is only a view-type over the elements of `ts`, therefore the elements of `ts` that were referenced by `subts` would change and be reassigned to the values of `a`.  This is similar to slicing in languages such as `python(numpy)` and `Matlab`.
 
- Currently, the focus is developing the `subtensor` as a view engine for the tensor type that would reference another tensor. The current implementation(**Note: ** This is currently a work in progress as will change) is as follows:
+ Currently, the focus is developing the `subtensor` as a view engine for the tensor type that would reference another tensor. The current implementation(**Note:** This is currently a work in progress as will change) is as follows:
 
 ```c++
 // The template params are the parent tensor engine type
