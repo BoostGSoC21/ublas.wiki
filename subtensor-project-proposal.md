@@ -2,7 +2,7 @@
 
 ### About
 
-This project aims to add `subtensor` in the existing `tensor` implementation in Boost.uBLAS. The tensor implementation does not allow the user to slice portions of a tensor and use them in expressions. These slices only represent but do not own the parent tensor from which they were created. The project aims to provide the following functionality as illustrated in this piece of code.
+This project aims to add `subtensor` in the existing `tensor` implementation in Boost.uBLAS. The tensor implementation does not allow the user to take arbitrary tensor slices and use them in expressions. These slices only represent but do not own the parent tensor from which they were created. The project aims to provide the following functionality as illustrated in this piece of code.
 
 ```c++
 auto ts = dynamic_tensor<float>{3, 4, 5, 20};
@@ -37,9 +37,9 @@ The `subtensor_engine` shall derive the `extents`, `layout` from the parent `ten
 
 ### Auxiliary types
 
-To have expressiveness in creating `subtensors`. There must be a way to create tensor slices(`subtensors`) that are easy to reason and think about. This is where auxiliary types such as `slice` and `strides` come in place. `slice` and `strides` make the library more expressive and user programs more concise and easy to code and understand. As shown above This relatively verbose syntax for slicing was preferred over other approaches, because slicing needs can
+To have expressiveness in creating `subtensors`. There must be a way to create tensor slices(`subtensors`) that are easy to reason and think about. This is where auxiliary types such as `slice` and `strides` come in place. `slice` and `strides` make the library more expressive and user programs more concise and easy to code and understand. As shown above, This relatively verbose syntax for slicing was preferred over other approaches, because slicing needs can
 vary substantially across different domains.
 
 ## Boost.uBLAS
 
-As highlighted above the addition of tensor slicing and creating `subtensors` is very integral to a linear algebra library. And it would allow for complex expression to be written using less code, and programmers can focus on solving problems.
+As highlighted above, tensor slicing and creating `subtensors` are integral to a linear algebra library. And it would allow for complex expression to be written using less code, and programmers can focus on solving problems.
