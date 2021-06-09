@@ -32,21 +32,26 @@ I also assure that I will be able to dedicatedly contribute 100% of my work to a
 
 I shall leave no stone unturned to fulfill my dreams with a great learning curve with hard work and dedication, which I find getting associated with this organization. Given an opportunity by the organization, I will try to put in my best efforts and dedication for the development of organization.
 
+
 1. Use of documentation as a single source to save energy and time
 
  Referring few researches it is estimated that average knowledge worker spends more than two hours per day only in needed information search. Effective documentation can provide a centralized, organized information and knowledge about a task, team or a project (step-by-step instruction and account logins). Latest information can be made available on this platform only so that no one has to spend hours trying to track down credentials, directions and details -digging information through various websites or downloading files. Streamlining the process of team working by spotting bottlenecks and bloated workflows can be achieved by documentation.
+
 
 2. Use of documentation in Quality and Process Control 
 
 The approach of flexibility to the team members in their work that suits them will result in best outputs. But at the same point of time organization will ensure consistent results that are delivered on regular basis. Cohesion amongst the team at some level is desired in order to not to look sloppy or uninformed. Documentation encourages knowledge sharing, empowering team members by elevating the understanding of the work process and projects to be finished in time. 
 
+
 3. Use of documentation in elimination duplicative work
 
 Documentation is used by the companies to collect research, cataloging projects done in pasts and share the decisions thereby benefitting and reducing rework and time to achieve desired results. It is also helpful to refer and learn from the projects and work carried out in past and improve. The new developers can get helpful directions, guides and notes which they can refer to speed up the responsibilities and new roles. The information in the documentation can be used as resources to work independently by figuring out the answers to the questions and getting solutions to their problems. 
 
+
 4. Smart Working
 
 Knowledge is as equal as currency. Being an efficient and irreplaceable person in a team, one must be one stop solution provider thereby developing a sense of security amongst team members and sharing the expertise to achieve organizational goals. Documentation increases the transparency thereby enhancing the collective knowledge of everyone in the team, as it becomes a culture and basic norm for a collaborate and strategic pathway. Everyone in the team can work smarter as the essential information will not be restricted to only one person thereby giving an autonomy to take there own decisions based on the basic information required.
+
 
 5. Motivating and incentivizing the participation of team members for documentation
 
