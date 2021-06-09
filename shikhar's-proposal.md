@@ -10,6 +10,17 @@ Thus, it is important to reengineer stereotypical view and thought process of th
 
 Time and efforts are required in documenting the code of any organization as important as fulfilling the requirements of our life to sustain and grow. Therefore efforts are required in documenting the code, so that it will help the project in long run. The documentation provides some edge over befits by assisting the new developers of open source who get panicked by observing the hefty codebase. Enhances the overall quality of the code being used by other's. It makes the maintenance of the repository more effective. All the parts of the code base can be tracked easily. Proper documentation can help the system to run seamlessly even during absenteeism and attrition. 
 
+The Software developers primarily treat source code important or even as only documentation. For practicing and manifestations, the code should be in detail and very precise. As the source code in its original form can't be read as plain text so in order to make software accessible and to maintain the readability documentation plays an important role. The documentation should be easy to understand, readable and should be written so that it can be used by future stakeholders. 
+
+* At the time of interfacing is done by the external model then the consumer should understand the exposed interfaces by the existing module.
+
+* Documentation is needed to be effective then it must be maintained along with the code itself. The documentation reflects can be changed as well when it comes to refactoring code. When the code is updated the tracking can be changed into the documentation that all seasoned engineering teams put.
+
+* Detail documentation plays a critical role when it comes to fixing a bug or a patch to be fixed faster.
+
+* To extend a module the existing models and the concepts need to be understood in detail.
+
+Apart from writing and designing, the codes are needed to be reviewed, CI testing. It is not correct to give least attention to documentation, as it is one of the best solution that can help to make any changes in future. At the same point of the time emphasis should be given for a proper description that will help in saving a huge amount in future. If someone want s to understand core of coding then all one has to do is point them to documentation. This is going to help in saving a lot of time as human dependencies are reduced. As a developer also understanding any intricacies is going to be supported by the above. Sometimes looking at one section of code may not result in clarity of the other sections related to it which can be clarified with the help of documentation. It is also required when writing how to use API's that can be read outside of the code, as all the service comes with unique API. The colleagues in other department can even read the documentation and know about it. Documentation is user friendly as the code which we write can be changed any time, if they don't meet our expectations.
 
 ## Relevance of my project proposal in Boost.ublas
 
