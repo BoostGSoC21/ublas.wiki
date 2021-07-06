@@ -12,7 +12,7 @@
 * [Home](https://github.com/BoostGSoC21/ublas/wiki/subtensor-home)
 * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/subtensor-project-proposal)
 * [Project Board](https://github.com/BoostGSoC21/ublas/projects/1)
-* [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/subtensor-milestone)
+* [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/Project-subtensor-milestones)
 
 ### Shikhar's wiki
 * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
