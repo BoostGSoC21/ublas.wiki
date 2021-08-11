@@ -19,5 +19,8 @@
 * [Project Proposal](https://github.com/BoostGSoC21/ublas/wiki/shikhar's-proposal)
 * [Project Board](https://github.com/BoostGSoC21/ublas/projects/2)
 * [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/milestones)
+* #### Implementation
+  * [Commit History](https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/shikhar)
+  * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC21:features/gsoc21/shikhar)
 * #### Discussions
   * [[**Resolved**] Setting up basic workflow](https://github.com/BoostGSoC21/ublas/discussions/10)
