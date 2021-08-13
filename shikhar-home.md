@@ -4,8 +4,8 @@
 | --------------- | --------------------------------- 
 | Project Title         | Docs
 | Working Branch        | [features/gsoc21/shikhar](https://github.com/BoostGSoC21/ublas/tree/features/gsoc21%2Fshikhar)               
-| Future Work           | (here)[https://github.com/BoostGSoC21/ublas/discussions/categories/project-asciidoc]
-| Commit History        | (here)[https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/shikhar]
+| Future Work           | [here](https://github.com/BoostGSoC21/ublas/discussions/categories/project-asciidoc)
+| Commit History        | [here](https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/shikhar)
 | Mentor                | [Cem Bassoy](https://github.com/bassoy) & [David Bellot](https://github.com/yimyom)
 
 #### Quick References
