@@ -1,0 +1,4 @@
+In the first iteration of the subtensor, we have restricted ourselves to look at subtensors with trivial strides
+That means the subtensor would be created with strides that are strictly strided. That means that the strides can be computed
+when creating the subtensor. and any sequential subtensor would then adapt these computed strides. Let's first verify if that can be done
+
