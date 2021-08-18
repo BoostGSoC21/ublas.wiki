@@ -1,3 +1,1 @@
-# Foreword
-
 The scope of the proposal submitted was limited to working with the the C++ headers. However it was discussed between me and my mentor to provide a better platform to the new developers for which good documentation was required. Therefore on mutual agreement between the two resulted in formulation and finalization of undertaking the assignment of documentation and upgrading it according to the user need.
