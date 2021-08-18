@@ -18,4 +18,6 @@
   * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC21:features/gsoc21/shikhar)
 * #### Discussions
   * [[**Resolved**] Setting up basic workflow](https://github.com/BoostGSoC21/ublas/discussions/10)
+* #### Challenges
+  * [Check automatic generation for mathjax](https://github.com/BoostGSoC21/ublas/issues/50)
 
