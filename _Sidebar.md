@@ -24,6 +24,7 @@
 *  [Discussions](https://github.com/BoostGSoC21/ublas/discussions/categories/project-subtensor)
 
 ### Shikhar's wiki
+* [Acknowledgement](https://github.com/BoostGSoC21/ublas/wiki/Acknowledgement)
 * [Home](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home)
 * [Project Proposal](https://github.com/BoostGSoC21/ublas/wiki/shikhar's-proposal)
 * [Project Board](https://github.com/BoostGSoC21/ublas/projects/2)
