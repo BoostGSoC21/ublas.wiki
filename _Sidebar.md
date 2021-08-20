@@ -13,9 +13,10 @@
   * [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/Project-subtensor-milestones)
   * [Project Board](https://github.com/BoostGSoC21/ublas/projects/1)
   * [Commits](https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/kannav)
+  * [Diff Comparison](https://github.com/boostorg/ublas/compare/develop...BoostGSoC21:features/gsoc21/kannav)
 * Documentation
   * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Project-Proposal)
-  * [`subtensor for dynamic_tensor`](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Docs)
+  * [`subtensor for dynamic_tensor`](https://github.com/BoostGSoC21/ublas/wiki/Dynamic-Subtensor-Docs)
   * [`span`](https://github.com/BoostGSoC21/ublas/wiki/Span-Docs)
   * [`subtensor for static_rank_tensor`](https://github.com/BoostGSoC21/ublas/wiki/Static-Rank-Subtensor-Docs) 
 * Future Work
