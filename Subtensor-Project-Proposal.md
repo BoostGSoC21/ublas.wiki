@@ -1,6 +1,6 @@
-## Subtensor
+# Subtensor
 
-### About
+## About
 
 This project aims to add `subtensor` in the existing `tensor` implementation in Boost.uBLAS. The tensor implementation does not allow the user to take arbitrary tensor slices and use them in expressions. These slices only represent but do not own the parent tensor from which they were created. The project aims to provide the following functionality as illustrated in this piece of code.
 
@@ -35,7 +35,11 @@ struct subtensor_engine;
 
 The `subtensor_engine` shall derive the `extents`, `layout` from the parent `tensor`.  This way, we can guarantee a subtensor in all cases would behave exactly as `tensor` as it is actually a  `tensor`.
 
-### Auxiliary types
+## Difference from previous implementation
+
+
+
+## Auxiliary types
 
 To have expressiveness in creating `subtensors`. There must be a way to create tensor slices(`subtensors`) that are easy to reason and think about. This is where auxiliary types such as `slice` and `strides` come in place. `slice` and `strides` make the library more expressive and user programs more concise and easy to code and understand. As shown above, This relatively verbose syntax for slicing was preferred over other approaches, because slicing needs can
 vary substantially across different domains.

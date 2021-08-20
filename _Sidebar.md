@@ -10,15 +10,14 @@
 * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Project-Description)
 ### Kannav's wiki
 * Implementation
-  * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Project-Proposal)
   * [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/Project-subtensor-milestones)
   * [Project Board](https://github.com/BoostGSoC21/ublas/projects/1)
   * [Commits](https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/kannav)
 * Documentation
-  * [`subtensor`](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Docs)
-  * [`span` and static spans](https://github.com/BoostGSoC21/ublas/wiki/Span-Docs)
-  * [static rank `subtensor`](https://github.com/BoostGSoC21/ublas/wiki/Static-Rank-Subtensor-Docs)
-  <!--- * [`subtensor` with static spans](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Docs) -->
+  * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Project-Proposal)
+  * [`subtensor for dynamic_tensor`](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Docs)
+  * [`span`](https://github.com/BoostGSoC21/ublas/wiki/Span-Docs)
+  * [`subtensor for static_rank_tensor`](https://github.com/BoostGSoC21/ublas/wiki/Static-Rank-Subtensor-Docs) 
 * Future Work
   * [`subtensor_iterator`](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Iterator-Docs)
 *  [Discussions](https://github.com/BoostGSoC21/ublas/discussions/categories/project-subtensor)
