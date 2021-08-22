@@ -18,7 +18,7 @@ template<class V/*Value type*/, std::size_t N, class L/*Layout*/>
 tensor_core<subtensor_engine<tensor_static_rank<V,N,L>>>
 ```
 
-
+### Construction 
 For `static_rank_tensor` the following example shows the ways in which `subtensor` can be specified.
 
 ```c++
