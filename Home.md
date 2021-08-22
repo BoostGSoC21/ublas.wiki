@@ -6,7 +6,7 @@ This wiki is to document the projects of Boost.uBLAS during Google Summer of Cod
 
 |                           Student                            |                           Project                            | Link to sub-wiki                                             |
 | :----------------------------------------------------------: | :----------------------------------------------------------: | ------------------------------------------------------------ |
-|    Kannav Mehta ([@abakfja](https://github.com/abakfja))     | [Finalizing and improving the subtensor type](https://summerofcode.withgoogle.com/projects/#6061868755451904) | [**link**](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Home) |
+|    Kannav Mehta ([@exclowd](https://github.com/exclowd))     | [Finalizing and improving the subtensor type](https://summerofcode.withgoogle.com/projects/#6061868755451904) | [**link**](https://github.com/BoostGSoC21/ublas/wiki/Subtensor-Home) |
 | Shikhar Vashistha ([@shikharvashistha](https://github.com/shikharvashistha)) | [Create a new docs with asciidoc](https://summerofcode.withgoogle.com/projects/#4602165349318656) | [**link**](https://github.com/BoostGSoC21/ublas/wiki/shikhar-home) |
 
 Please feel free to leave your suggestions and feedback.
