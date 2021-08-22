@@ -10,7 +10,6 @@
 * [Project Description](https://github.com/BoostGSoC21/ublas/wiki/Project-Description)
 ### Kannav's wiki
 * Implementation
-  * [Milestones and Tasks](https://github.com/BoostGSoC21/ublas/wiki/Project-subtensor-milestones)
   * [Project Board](https://github.com/BoostGSoC21/ublas/projects/1)
   * [Commits](https://github.com/BoostGSoC21/ublas/commits/features/gsoc21/kannav)
   * [Diff Comparison](https://github.com/boostorg/ublas/compare/features/subtensor...BoostGSoC21:features/gsoc21/kannav)
